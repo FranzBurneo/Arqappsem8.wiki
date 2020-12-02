@@ -1,0 +1,21 @@
+* Diseño dirigido por el dominio
+** ¿Qué es el dominio? 
+La definición común de diccionario de dominio: "Una esfera de conocimiento o actividad". Profundizando un poco en eso, dominio en el ámbito de la ingeniería de software comúnmente se refiere al área temática en la que se pretende aplicar la aplicación. En otras palabras, durante el desarrollo de la aplicación, dominio es la "esfera de conocimiento y actividad alrededor de la cual gira la lógica de la aplicación".
+** ¿Qué es el diseño dirigido por el dominio?
+[[https://images-na.ssl-images-amazon.com/images/I/51sZW87slRL.jpg]]
+
+Inicialmente introducido y popularizado por el programador Eric Evans en su libro de 2004, /Domain-Driven Design: Tackling Complexity in the Heart of Software/, diseño dirigido por el dominio es la expansión y aplicación del concepto dominio, ya que se aplica al desarrollo de software. Su objetivo es facilitar la creación de aplicaciones complejas conectando las piezas relacionadas del software en un modelo en constante evolución. DDD se centra en tres principios básicos:
+1. Concéntrese en el núcleo /dominio/ y /dominio lógico/
+2. Basar diseños complejos en modelos de /dominio/
+3. Colaborar constantemente con expertos en /dominio/, para mejorar el modelo de aplicación y resolver cualquier problema de /dominio/ emergente relacionado.
+El /diseño impulsado por el dominio/ de Evans define además algunos términos comunes que son útiles al describir y discutir DDD prácticas:
+
+*Contexto:* el escenario en el que aparece una palabra o declaración que determina su significado. Las declasraciones sobre un modelo solo pueden entenderse en un contexto.
+
+*Modelo:* Un sistema de abstracciones que describe aspectos seleccionados de un /dominio/ y puede usarse para resolver problemas relacionados con este /dominio/.
+
+*Lenguaje ubicuo:* un lenguaje estructurado en torno al /modelo de dominio/ y utilizado por todos los miembros del equipo para conectar todas las actividades del equipo con el software.
+
+*Contexto delimitado:* descripción de un límite (generalmente un subsistema o el trabajo de un equipo específico) dentro del cual se define y aplica un modelo en particular.
+
+
